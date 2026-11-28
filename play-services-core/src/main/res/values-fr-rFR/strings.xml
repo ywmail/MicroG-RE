@@ -97,7 +97,7 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="games_title">Google Play Jeux</string>
     <string name="games_info_title"><xliff:g example="F-Droid">%1$s</xliff:g> souhaite utiliser Google Play Jeux.</string>
     <string name="games_info_content">Pour utiliser Google Play Jeux, il est nécessaire d\'installer l\'application Google Play Jeux. L\'application peut continuer sans Play Jeux, mais il est possible qu\'elle se comporte de manière inattendue.</string>
-    <string name="pick_place_title">Sélectionner un lieu</string>
+    <string name="pick_place_title">Choisir un lieu</string>
     <string name="place_picker_select_title">Sélectionner cet emplacement</string>
     <string name="place_picker_nearby_places">Lieux à proximité</string>
     <string name="network_type_mobile">Réseau mobile</string>
@@ -211,7 +211,7 @@ Veuillez configurer un écran de verrouillage avec un mot de passe, un code PIN 
     <string name="update_notification_text">La nouvelle version v%s est disponible. Appuyez pour mettre à jour</string>
     <string name="update_notification_channel">Mises à jour</string>
     <string name="update_notification_permission_title">Notifications</string>
-    <string name="update_notification_permission_message">Pour vous informer lorsqu\'une nouvelle mise à jour est disponible, MicroG-RE a besoin de l\'autorisation d’envoyer des notifications. Veuillez autoriser les notifications afin de recevoir les alertes de mise à jour.</string>
+    <string name="update_notification_permission_message">Pour vous informer lorsqu\'une nouvelle mise à jour est disponible, MicroG-RE a besoin de l\'autorisation d\'envoyer des notifications. Veuillez autoriser les notifications afin de recevoir les alertes de mise à jour.</string>
     <string name="update_notification_permission_allow">Autoriser</string>
     <string name="update_notification_permission_not_now">Pas maintenant</string>
     <string name="update_notification_permission_open_settings">Ouvrir les paramètres</string>
@@ -296,9 +296,9 @@ Vérifiez le statut d'enregistrement de l'appareil. Certaines applications pourr
     <string name="pref_safetynet_test_not_completed">Pas encore terminé</string>
     <string name="pref_safetynet_test_no_result">Aucun résultat</string>
     <string name="pref_safetynet_test_invalid_json">JSON invalide</string>
-    <string name="push_notifications_summary_off">DÉSACTIVÉ</string>
-    <string name="push_notifications_summary_automatic">ACTIVÉ / Automatique : %s</string>
-    <string name="push_notifications_summary_manual">ACTIVÉ / Manuel: %s</string>
+    <string name="push_notifications_summary_off">DÉSACTIVÉES</string>
+    <string name="push_notifications_summary_automatic">ACTIVÉES / Automatique : %s</string>
+    <string name="push_notifications_summary_manual">ACTIVÉES / Manuel: %s</string>
     <string name="push_notifications_summary_values_seconds">%s secondes</string>
     <string name="push_notifications_summary_values_minutes">%s minutes</string>
     <string name="pref_vending_licensing_category">Licence Google Play</string>

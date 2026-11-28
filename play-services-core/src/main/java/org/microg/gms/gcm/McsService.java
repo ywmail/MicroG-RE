@@ -66,6 +66,7 @@ import org.microg.gms.gcm.mcs.Setting;
 import java.io.Closeable;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
+import java.net.InetSocketAddress;
 import java.net.Socket;
 import java.net.SocketException;
 import java.util.ArrayList;
@@ -104,6 +105,9 @@ public class McsService extends Service implements Handler.Callback {
     public static final int[] SERVICE_PORTS = {5228, 443};
 
     private static final int WAKELOCK_TIMEOUT = 5000;
+    // RE changes start
+    private static final int CONNECT_TIMEOUT_MS = 20000;
+    // RE changes end
     // On bad mobile network a ping can take >60s, so we wait for an ACK for 90s
     private static final int HEARTBEAT_ACK_AFTER_PING_TIMEOUT_MS = 90000;
 
@@ -477,10 +481,16 @@ public class McsService extends Service implements Handler.Callback {
         this.wasTornDown = false;
 
         logd(this, "Starting MCS connection to port " + port + "...");
-        Socket socket = new Socket(SERVICE_HOST, port);
+        // RE changes start
+        Socket socket = new Socket();
+        socket.connect(new InetSocketAddress(SERVICE_HOST, port), CONNECT_TIMEOUT_MS);
         logd(this, "Connected to " + SERVICE_HOST + ":" + port);
         sslSocket = SSLContext.getDefault().getSocketFactory().createSocket(socket, SERVICE_HOST, port, true);
+        // Bound the TLS handshake, then restore blocking reads (liveness is tracked by heartbeats)
+        sslSocket.setSoTimeout(CONNECT_TIMEOUT_MS);
         startHandshake((SSLSocket) sslSocket);
+        sslSocket.setSoTimeout(0);
+        // RE changes end
         logd(this, "Activated SSL with " + SERVICE_HOST + ":" + port);
         inputStream = new McsInputStream(sslSocket.getInputStream(), rootHandler);
         outputStream = new McsOutputStream(sslSocket.getOutputStream(), rootHandler);
@@ -592,18 +602,35 @@ public class McsService extends Service implements Handler.Callback {
 
     private void handleAppMessage(DataMessageStanza msg) {
         String packageName = msg.category;
+        // RE changes start: Resolve real package name if this is an aliased Google app
+        String realPackage = database.resolveRealPackage(packageName);
+        if (realPackage != null && !realPackage.equals(packageName)) {
+            logd(this, "handleAppMessage: resolving spoofed category " + packageName + " -> " + realPackage);
+            packageName = realPackage;
+        }
+        // RE changes end
         database.noteAppMessage(packageName, DataMessageStanza.ADAPTER.encodedSize(msg));
         GcmDatabase.App app = database.getApp(packageName);
 
         // Apps patched for the renamed base package listen on the package-scoped action;
         // deliver with whichever action the app actually has a receiver registered for.
-        String deliveryAction = ACTION_C2DM_RECEIVE;
-        Intent probe = new Intent(ACTION_C2DM_RECEIVE_PACKAGE);
-        probe.setPackage(packageName);
-        List<ResolveInfo> packageReceivers = getPackageManager().queryBroadcastReceivers(probe, 0);
-        if (packageReceivers != null && !packageReceivers.isEmpty()) {
-            deliveryAction = ACTION_C2DM_RECEIVE_PACKAGE;
+        // RE changes start: Probe candidate actions (basePackage, morphe, legacy)
+        String deliveryAction = ACTION_C2DM_RECEIVE_LEGACY;
+        String[] actionsToProbe = new String[] {
+            ACTION_C2DM_RECEIVE_PACKAGE,
+            "app.morphe.android.c2dm.intent.RECEIVE",
+            ACTION_C2DM_RECEIVE_LEGACY
+        };
+        for (String action : actionsToProbe) {
+            Intent probe = new Intent(action);
+            probe.setPackage(packageName);
+            List<ResolveInfo> packageReceivers = getPackageManager().queryBroadcastReceivers(probe, 0);
+            if (packageReceivers != null && !packageReceivers.isEmpty()) {
+                deliveryAction = action;
+                break;
+            }
         }
+        // RE changes end
 
         Intent intent = new Intent();
         intent.setAction(deliveryAction);
@@ -617,11 +644,14 @@ public class McsService extends Service implements Handler.Callback {
             intent.putExtra(EXTRA_RAWDATA_BASE64, Base64.encodeToString(msg.raw_data.toByteArray(), Base64.DEFAULT));
             intent.putExtra(EXTRA_RAWDATA, msg.raw_data.toByteArray());
         }
-        if (app.wakeForDelivery) {
+        // RE changes start: Safe wakeForDelivery guard against null app
+        boolean wakeForDelivery = (app != null) ? app.wakeForDelivery : true;
+        if (wakeForDelivery) {
             intent.addFlags(Intent.FLAG_INCLUDE_STOPPED_PACKAGES);
         } else {
             intent.addFlags(Intent.FLAG_EXCLUDE_STOPPED_PACKAGES);
         }
+        // RE changes end
         for (AppData appData : msg.app_data) {
             if (appData.key == null) continue;
             String key = appData.key.toLowerCase(Locale.US);
@@ -643,7 +673,9 @@ public class McsService extends Service implements Handler.Callback {
 
         if (receiverPermission == null) {
             // Without receiver permission, we only restrict by package name
-            if (app.wakeForDelivery) addPowerSaveTempWhitelistApp(packageName);
+            // RE changes start: Use guarded wakeForDelivery
+            if (wakeForDelivery) addPowerSaveTempWhitelistApp(packageName);
+            // RE changes end
             logd(this, "Deliver message to all receivers in package " + packageName);
             intent.setPackage(packageName);
             sendOrderedBroadcast(intent, null);
@@ -656,11 +688,15 @@ public class McsService extends Service implements Handler.Callback {
                     Intent targetIntent = new Intent(intent);
                     targetIntent.setComponent(new ComponentName(resolveInfo.activityInfo.packageName, resolveInfo.activityInfo.name));
                     if (resolveInfo.activityInfo.packageName.equals(packageName)) {
-                        if (app.wakeForDelivery) addPowerSaveTempWhitelistApp(packageName);
+                        // RE changes start: Use guarded wakeForDelivery
+                        if (wakeForDelivery) addPowerSaveTempWhitelistApp(packageName);
+                        // RE changes end
                         // We don't need receiver permission for our own package
                         logd(this, "Deliver message to own receiver " + resolveInfo);
                         sendOrderedBroadcast(targetIntent, null);
-                    } else if (resolveInfo.filter.hasCategory(packageName)) {
+                    // RE changes start: Null-safe filter check
+                    } else if (resolveInfo.filter != null && resolveInfo.filter.hasCategory(packageName)) {
+                    // RE changes end
                         // Permission required
                         logd(this, "Deliver message to third-party receiver (with permission check)" + resolveInfo);
                         sendOrderedBroadcast(targetIntent, receiverPermission);
