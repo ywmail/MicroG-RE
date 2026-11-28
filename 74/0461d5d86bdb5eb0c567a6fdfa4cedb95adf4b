@@ -1,0 +1,623 @@
+.github/workflows/release.yml
+  s_8f7e320957b761::t_baa27050987da2 6-9
+play-services-core/src/main/java/org/microg/gms/gservices/GServicesProvider.java
+  s_8f7e320957b761::t_8515f5c3818520 76
+  s_8f7e320957b761::t_7b1424ae7cc910 74-75
+  s_8f7e320957b761::t_b6f5c1116bcb23 77-79
+  s_8f7e320957b761::t_6e1122e9b542c8 80
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/extensions.kt
+  s_8f7e320957b761::t_334dc8a0b0b151 89,99,105-148,151,154,196,204,207,219,230,251,263,266,271,303,313,319,325,379
+  s_8f7e320957b761::t_fa23e066756a1b 86-88
+  s_8f7e320957b761::t_3245c71d0f5249 90-92,96-98
+  s_8f7e320957b761::t_ba35edc8000b61 100-104
+  s_8f7e320957b761::t_6e0d04f07c10df 149-150
+  s_8f7e320957b761::t_2894d78edc12c1 152-153
+  s_8f7e320957b761::t_395150b0d775e2 155-157,193-195
+  s_8f7e320957b761::t_3cea8df2361915 197-199,201-203
+  s_8f7e320957b761::t_5647d44cc39b4a 205-206
+  s_8f7e320957b761::t_e2070afc8b7bbc 208-210,216-218
+  s_8f7e320957b761::t_ff7bfa7803576a 220-222,227-229
+  s_8f7e320957b761::t_d4fbc533c5788c 231-233,248-250
+  s_8f7e320957b761::t_f0505c84f045eb 252-254,260-262
+  s_8f7e320957b761::t_3d8d2e8c99e5f4 264-265
+  s_8f7e320957b761::t_8612fb97a52b68 267-270
+  s_8f7e320957b761::t_7b3b5369c74e39 272-274,300-302
+  s_8f7e320957b761::t_2945b8fb563181 304
+  s_8f7e320957b761::t_bb5488033034b5 310-312
+  s_8f7e320957b761::t_b68d022e8cc312 314-318
+  s_8f7e320957b761::t_1342b1878e5d44 320-324
+  s_8f7e320957b761::t_eceb853607948f 326-328
+  s_8f7e320957b761::t_496e27c439d80a 376-378
+  s_8f7e320957b761::t_c5c677522e1742 380-381
+  s_8f7e320957b761::t_b45c14f5aa0b87 8-23,25-34,36-51,54-85,93-95,158-192,200,211-215,223-226,234-247,255-259,275-299,307-309,329-364,369-375
+.gitignore
+  s_8f7e320957b761::t_bf9bfe84498dab 14
+README.md
+  s_8f7e320957b761::t_cd679161121909 40-51
+build.gradle
+  s_8f7e320957b761::t_ffa9ae8f225f11 108-109,132-142
+firebase-auth/core/src/main/AndroidManifest.xml
+  s_8f7e320957b761::t_d41d9856e17bde 9-12,14,28,33
+firebase-auth/core/src/main/kotlin/org/microg/gms/firebase/auth/FirebaseAuthService.kt
+  s_8f7e320957b761::t_73357cc8f0fe19 374-376
+firebase-auth/core/src/main/kotlin/org/microg/gms/firebase/auth/ReCaptchaOverlayService.kt
+  s_8f7e320957b761::t_7045bb75fd1c1f 1-177
+play-services-api/src/main/aidl/com/google/android/gms/phenotype/GenericDimension.aidl
+  s_8f7e320957b761::t_d7f2bdb454ee16 1-9
+play-services-api/src/main/aidl/com/google/android/gms/phenotype/internal/IFlagUpdateListener.aidl
+  s_8f7e320957b761::t_8c1ea49c215bbb 1-11
+play-services-api/src/main/aidl/com/google/android/gms/phenotype/internal/IGetStorageInfoCallbacks.aidl
+  s_8f7e320957b761::t_2d69d895ce4fda 1-13
+play-services-api/src/main/aidl/com/google/android/gms/phenotype/internal/IPhenotypeService.aidl
+  s_8f7e320957b761::t_860334f5b7bb28 5-8,10-12,33-36,40-42,47-53
+play-services-api/src/main/java/com/google/android/gms/phenotype/DogfoodsToken.java
+  s_8f7e320957b761::t_a5de7d1edb852b 11-22
+play-services-api/src/main/java/com/google/android/gms/phenotype/FlagOverride.java
+  s_8f7e320957b761::t_d87eee243065dd 1-43
+play-services-api/src/main/java/com/google/android/gms/phenotype/FlagOverrides.java
+  s_8f7e320957b761::t_ac6110c508366e 8-12,16-28
+play-services-api/src/main/java/com/google/android/gms/phenotype/RegistrationInfo.java
+  s_8f7e320957b761::t_92d796839f7508 25-32
+play-services-base/core/src/main/java/org/microg/gms/common/HttpFormClient.java
+  s_8f7e320957b761::t_addca64f31fc3e 39-59,61-72,75-81,84,88-92,94-101,104-112
+play-services-base/core/src/main/kotlin/org/microg/gms/common/PackageSpoofUtils.kt
+  s_8f7e320957b761::t_eb9e157af994cf 11-13,15-39,127,150
+play-services-base/core/src/main/res/values-am-rET/values/strings.xml
+  s_8f7e320957b761::t_bf87120687ce6f 6-24
+play-services-base/core/src/main/res/values-as-rIN/values/strings.xml
+  s_8f7e320957b761::t_50068b1c7e2b77 6-24
+play-services-base/core/src/main/res/values-be-rBY/values/strings.xml
+  s_8f7e320957b761::t_60217cac89e66b 8-9,12,14,17
+play-services-base/core/src/main/res/values-bs-rBA/values/strings.xml
+  s_8f7e320957b761::t_e099e4e542c847 6-24
+play-services-base/core/src/main/res/values-ca-rES/values/strings.xml
+  s_8f7e320957b761::t_b37f56310c67e7 7-23
+play-services-base/core/src/main/res/values-et-rEE/values/strings.xml
+  s_8f7e320957b761::t_52a408421ddc1b 6-24
+play-services-base/core/src/main/res/values-eu-rES/values/strings.xml
+  s_8f7e320957b761::t_8f30bdc1dd72c4 6-24
+play-services-base/core/src/main/res/values-fr-rFR/values/strings.xml
+  s_8f7e320957b761::t_27adeb4f1696c1 7
+play-services-base/core/src/main/res/values-gl-rES/values/strings.xml
+  s_8f7e320957b761::t_8c0ad2ff4470c6 8-10,14,17,22-23
+play-services-base/core/src/main/res/values-gu-rIN/values/strings.xml
+  s_8f7e320957b761::t_def2089f2580d8 6
+play-services-base/core/src/main/res/values-hy-rAM/values/strings.xml
+  s_8f7e320957b761::t_b828e82eb8a442 6-24
+play-services-base/core/src/main/res/values-ka-rGE/values/strings.xml
+  s_8f7e320957b761::t_d4206187412adf 6-24
+play-services-base/core/src/main/res/values-kk-rKZ/values/strings.xml
+  s_8f7e320957b761::t_1a522f38e30106 6-24
+play-services-base/core/src/main/res/values-km-rKH/values/strings.xml
+  s_8f7e320957b761::t_416fb3c7baf396 6
+play-services-base/core/src/main/res/values-ky-rKG/values/strings.xml
+  s_8f7e320957b761::t_3d4ab89e306597 8-9,12,14,17
+play-services-base/core/src/main/res/values-lo-rLA/values/strings.xml
+  s_8f7e320957b761::t_bd8850ed0382d6 6-24
+play-services-base/core/src/main/res/values-lt-rLT/values/strings.xml
+  s_8f7e320957b761::t_aca6b1f2cc3657 8-10,14,17
+play-services-base/core/src/main/res/values-lv-rLV/values/strings.xml
+  s_8f7e320957b761::t_cf7a624f877137 8-9,12,14-15,17,21
+play-services-base/core/src/main/res/values-mk-rMK/values/strings.xml
+  s_8f7e320957b761::t_f5a5a3a59bfe97 8-9,14,17
+play-services-base/core/src/main/res/values-mn-rMN/values/strings.xml
+  s_8f7e320957b761::t_63e51ec0fc5ef9 6-24
+play-services-base/core/src/main/res/values-mr-rIN/values/strings.xml
+  s_8f7e320957b761::t_e3f563367636ad 7,10-11,13,15-16,18-23
+play-services-base/core/src/main/res/values-ms-rMY/values/strings.xml
+  s_8f7e320957b761::t_26a9708f76ff35 8-9,14,17
+play-services-base/core/src/main/res/values-my-rMM/values/strings.xml
+  s_8f7e320957b761::t_6d02e3431aa44e 6
+play-services-base/core/src/main/res/values-sw-rKE/values/strings.xml
+  s_8f7e320957b761::t_2cdecafa302302 6-24
+play-services-base/core/src/main/res/values-ta-rIN/values/strings.xml
+  s_8f7e320957b761::t_0177a5aed306a9 6
+play-services-base/core/src/main/res/values-te-rIN/values/strings.xml
+  s_8f7e320957b761::t_b342f1933477bc 6-8
+play-services-base/core/src/main/res/values-uz-rUZ/values/strings.xml
+  s_8f7e320957b761::t_46c6741e9bee78 7-8,10-11,13,15-16,18-23
+play-services-base/core/src/main/res/values-zu-rZA/values/strings.xml
+  s_8f7e320957b761::t_4a8d0301b8ac89 6-24
+play-services-base/src/main/java/com/google/android/gms/common/images/ImageManager.java
+  s_8f7e320957b761::t_c16ac0615ce311 183-186
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/CastContextImpl.java
+  s_8f7e320957b761::t_9b49a0d48c3eff 1-409
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/CastDynamiteModuleImpl.java
+  s_8f7e320957b761::t_b438b506ba47a3 1-83
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/CastSessionImpl.java
+  s_8f7e320957b761::t_6cd7b337dc07df 1-146
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/DiscoveryManagerImpl.java
+  s_8f7e320957b761::t_82531152afcd67 1-66
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/MediaRouterCallbackImpl.java
+  s_8f7e320957b761::t_bd19fb031281a7 1-104
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/ReconnectionServiceImpl.java
+  s_8f7e320957b761::t_0b6470604d2e00 1-141
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/SessionImpl.java
+  s_8f7e320957b761::t_ea1aac66226b19 1-329
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/internal/SessionManagerImpl.java
+  s_8f7e320957b761::t_ce716c98227dd3 1-502
+play-services-cast-framework/core/src/main/java/com/google/android/gms/cast/framework/media/internal/FetchBitmapTaskImpl.java
+  s_8f7e320957b761::t_d3a325c608f27d 1-146
+play-services-cast-framework/core/src/main/java/com/google/android/gms/dynamite/descriptors/com/google/android/gms/cast/framework/dynamite/ModuleDescriptor.java
+  s_8f7e320957b761::t_338f8f979a5f80 1-11
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/ICastConnectionController.aidl
+  s_8f7e320957b761::t_ac156715c645f3 1-11
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/ICastSession.aidl
+  s_8f7e320957b761::t_4197c65a836c70 1-15
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/IDiscoveryManager.aidl
+  s_8f7e320957b761::t_de19558f1b9844 1-12
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/ISession.aidl
+  s_8f7e320957b761::t_e80a39cb151144 1-24
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/ISessionProxy.aidl
+  s_8f7e320957b761::t_55fcfef4631e40 1-15
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/internal/ICastDynamiteModule.aidl
+  s_8f7e320957b761::t_e3318f00fdff5c 1-26
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/internal/IMediaRouter.aidl
+  s_8f7e320957b761::t_b317694354c809 1-22
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/internal/IMediaRouterCallback.aidl
+  s_8f7e320957b761::t_acbf952d4731a9 1-16
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/media/internal/IFetchBitmapTask.aidl
+  s_8f7e320957b761::t_824fdc58a790d3 1-8
+play-services-cast-framework/src/main/aidl/com/google/android/gms/cast/framework/media/internal/IFetchBitmapTaskProgressPublisher.aidl
+  s_8f7e320957b761::t_cbefc69e2f9fd8 1-6
+play-services-cast-framework/src/main/java/com/google/android/gms/cast/framework/ReconnectionService.java
+  s_8f7e320957b761::t_adf8fec9c41833 36
+play-services-cast/core/build.gradle
+  s_8f7e320957b761::t_b47a6e6de8b882 1-66
+play-services-cast/core/src/main/java/org/microg/gms/cast/CastDeviceControllerService.java
+  s_8f7e320957b761::t_a3b7310188dc3f 1-91
+play-services-cast/core/src/main/java/org/microg/gms/cast/CastDiscoveryState.java
+  s_8f7e320957b761::t_a0f64fac2daf67 1-53
+play-services-cast/core/src/main/java/org/microg/gms/cast/CastMediaRouteController.java
+  s_8f7e320957b761::t_0b4c0aac4fd958 1-1087
+play-services-cast/core/src/main/java/org/microg/gms/cast/CastMediaRouteProvider.java
+  s_8f7e320957b761::t_27ebb3b6ce05d6 1-642
+play-services-cast/core/src/main/java/org/microg/gms/cast/CastReceiverKind.java
+  s_8f7e320957b761::t_7e8990a0a02fd4 1-48
+play-services-cast/core/src/main/java/org/microg/gms/cast/RemotePlaybackControlActions.java
+  s_8f7e320957b761::t_ec212caaae1446 1-29
+play-services-cast/core/src/main/kotlin/org/microg/gms/cast/CastChannelRegistry.kt
+  s_8f7e320957b761::t_38096c88cc96c2 1-34
+play-services-cast/core/src/main/kotlin/org/microg/gms/cast/CastDeviceControllerImpl.kt
+  s_8f7e320957b761::t_fb116c4be756c6 1-453
+play-services-cast/core/src/main/kotlin/org/microg/gms/cast/CastServiceImpl.kt
+  s_8f7e320957b761::t_fef655b86093ed 1-69
+play-services-cast/core/src/main/kotlin/org/microg/gms/cast/channel/CastChannel.kt
+  s_8f7e320957b761::t_2b10f6d02c6de6 1-284
+play-services-cast/core/src/main/kotlin/org/microg/gms/cast/channel/CastDeviceSession.kt
+  s_8f7e320957b761::t_97246eb53f3325 1-528
+play-services-cast/core/src/main/proto/cast_channel.proto
+  s_8f7e320957b761::t_6a50d4ea5ec2ef 1-55
+play-services-cast/core/src/test/java/com/google/android/gms/cast/CastDeviceIconSelectionTest.java
+  s_8f7e320957b761::t_dd9ef53470f5cf 1-83
+play-services-cast/core/src/test/java/org/microg/gms/cast/CastDiscoveryStateTest.java
+  s_8f7e320957b761::t_740f486abfe1c1 1-82
+play-services-cast/core/src/test/java/org/microg/gms/cast/CastHardwareReceiverTest.java
+  s_8f7e320957b761::t_d8d6bcb856a9cd 1-98
+play-services-cast/core/src/test/java/org/microg/gms/cast/CastLoopbackReceiverTest.java
+  s_8f7e320957b761::t_c506a53883d908 1-82
+play-services-cast/core/src/test/java/org/microg/gms/cast/CastRouteAliasTest.java
+  s_8f7e320957b761::t_f7d2eec05afbc6 1-121
+play-services-cast/core/src/test/java/org/microg/gms/cast/RemotePlaybackAdvertisedActionsTest.java
+  s_8f7e320957b761::t_7cbc22c4b4961e 1-41
+play-services-cast/core/src/test/java/org/microg/gms/cast/RemotePlaybackControlTest.java
+  s_8f7e320957b761::t_c4b4d5416b9b96 1-232
+play-services-cast/core/src/test/java/org/microg/gms/cast/RemotePlaybackIdleOutcomeTest.java
+  s_8f7e320957b761::t_b382503b9059c6 1-51
+play-services-cast/core/src/test/java/org/microg/gms/cast/RemotePlaybackResponseOwnershipTest.java
+  s_8f7e320957b761::t_4b41a1d7ddf6fd 1-340
+play-services-cast/core/src/test/java/org/microg/gms/cast/RemotePlaybackSessionQueueTest.java
+  s_8f7e320957b761::t_58b7a44b1f2855 1-367
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/CastDeviceControllerLifecycleTest.kt
+  s_8f7e320957b761::t_8f01a5797027a4 1-165
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/CastDeviceControllerReconnectTest.kt
+  s_8f7e320957b761::t_6e4453164c2270 1-323
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastChannelControlMessageTest.kt
+  s_8f7e320957b761::t_7b34df91713dd1 1-195
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastChannelEnvelopeBoundaryTest.kt
+  s_8f7e320957b761::t_ff10344f7b2e0a 1-175
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastChannelFramingTest.kt
+  s_8f7e320957b761::t_063be0846e4153 1-181
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionJoinTest.kt
+  s_8f7e320957b761::t_41f8ebbf574e79 1-419
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionLaunchOptionsTest.kt
+  s_8f7e320957b761::t_e4378e303c7c82 1-173
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionOperationCompletionTest.kt
+  s_8f7e320957b761::t_4e0ccd5d9cf23d 1-192
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionRoutingTest.kt
+  s_8f7e320957b761::t_50e9d26915ca21 1-113
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionSendCompletionTest.kt
+  s_8f7e320957b761::t_9471b6688a3260 1-200
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionStopReplyTest.kt
+  s_8f7e320957b761::t_4df37d4625b40f 1-220
+play-services-cast/core/src/test/kotlin/org/microg/gms/cast/channel/CastDeviceSessionUtf8SendBoundaryTest.kt
+  s_8f7e320957b761::t_cc5805fa5aad9d 1-174
+play-services-cast/src/main/aidl/com/google/android/gms/cast/internal/ICastDeviceController.aidl
+  s_8f7e320957b761::t_a899109bc4192b 1-27
+play-services-cast/src/main/aidl/com/google/android/gms/cast/internal/ICastDeviceControllerListener.aidl
+  s_8f7e320957b761::t_c9622b84355afb 1-25
+play-services-cast/src/main/aidl/com/google/android/gms/cast/internal/ICastService.aidl
+  s_8f7e320957b761::t_1c78cd1cb90ffb 1-19
+play-services-cast/src/main/java/com/google/android/gms/cast/ApplicationMetadata.java
+  s_8f7e320957b761::t_cd15e8b12cdb19 46-50
+play-services-cast/src/main/java/com/google/android/gms/cast/CastDevice.java
+  s_8f7e320957b761::t_f168e560c1491f 1-290
+play-services-cast/src/main/java/com/google/android/gms/cast/CastMediaControlIntent.java
+  s_8f7e320957b761::t_48314cb4ad94cd 1-155
+play-services-cast/src/main/java/com/google/android/gms/cast/JoinOptions.java
+  s_8f7e320957b761::t_465a5978742a0f 28-32
+play-services-core-proto/src/main/proto/phenotype.proto
+  s_8f7e320957b761::t_6daf2fc3a972fc 1-314
+play-services-core/microg-ui-tools/src/main/res/values-am-rET/strings.xml
+  s_8f7e320957b761::t_9189fe9ec8e9fe 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-as-rIN/strings.xml
+  s_8f7e320957b761::t_0cea35039e6257 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-be-rBY/strings.xml
+  s_8f7e320957b761::t_566023073b2404 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-bs-rBA/strings.xml
+  s_8f7e320957b761::t_6d5a7fb0270404 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-ca-rES/strings.xml
+  s_8f7e320957b761::t_809ae7018f447b 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-et-rEE/strings.xml
+  s_8f7e320957b761::t_3e9ba351e931d8 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-eu-rES/strings.xml
+  s_8f7e320957b761::t_00a195b2ca7c61 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-gl-rES/strings.xml
+  s_8f7e320957b761::t_e0fe59bcb42715 18-19,22,24-25,27-28,30,32
+play-services-core/microg-ui-tools/src/main/res/values-hy-rAM/strings.xml
+  s_8f7e320957b761::t_3e695165e2c2e3 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-ka-rGE/strings.xml
+  s_8f7e320957b761::t_992c50e7797a3c 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-kk-rKZ/strings.xml
+  s_8f7e320957b761::t_51edad02a47cab 18-26
+play-services-core/microg-ui-tools/src/main/res/values-ky-rKG/strings.xml
+  s_8f7e320957b761::t_85971f7070b9c2 18-26
+play-services-core/microg-ui-tools/src/main/res/values-lo-rLA/strings.xml
+  s_8f7e320957b761::t_c49c3ba49f63c1 18-26
+play-services-core/microg-ui-tools/src/main/res/values-lt-rLT/strings.xml
+  s_8f7e320957b761::t_807356c7b02e4c 18-19,22,24-25,27,30-31
+play-services-core/microg-ui-tools/src/main/res/values-lv-rLV/strings.xml
+  s_8f7e320957b761::t_0996523280f7a7 18-32,34
+play-services-core/microg-ui-tools/src/main/res/values-mk-rMK/strings.xml
+  s_8f7e320957b761::t_b2ebe6a0ef77f4 18-19,22,24-25,27-28,30
+play-services-core/microg-ui-tools/src/main/res/values-mn-rMN/strings.xml
+  s_8f7e320957b761::t_e7747c659e3ce5 18-26
+play-services-core/microg-ui-tools/src/main/res/values-mr-rIN/strings.xml
+  s_8f7e320957b761::t_be17a9511c4c6a 20,23,26,30
+play-services-core/microg-ui-tools/src/main/res/values-ms-rMY/strings.xml
+  s_8f7e320957b761::t_8d5f0640c2fed6 18-26
+play-services-core/microg-ui-tools/src/main/res/values-sw-rKE/strings.xml
+  s_8f7e320957b761::t_233c1386641725 18-26
+play-services-core/microg-ui-tools/src/main/res/values-ta-rIN/strings.xml
+  s_8f7e320957b761::t_fa8d83468c25f3 18-26
+play-services-core/microg-ui-tools/src/main/res/values-zu-rZA/strings.xml
+  s_8f7e320957b761::t_05823923120532 18-32,34
+play-services-core/src/main/AndroidManifest.xml
+  s_8f7e320957b761::t_bcc56560c2e0e5 161,163,212-219,608,760,785,858,867,1066,1117,1121,1124-1142
+play-services-core/src/main/java/com/google/android/gms/chimera/container/DynamiteLoaderImpl.java
+  s_8f7e320957b761::t_59323a35f7ceee 1-99
+play-services-core/src/main/java/org/microg/gms/auth/AuthManager.java
+  s_8f7e320957b761::t_b3f2173989f0fe 19,28,34,43-45,324-328,331-345,391-397
+play-services-core/src/main/java/org/microg/gms/auth/AuthManagerServiceImpl.java
+  s_8f7e320957b761::t_4d170e3e5f1ef1 27,58,64,173-174,181,191-192
+play-services-core/src/main/java/org/microg/gms/auth/loginservice/AccountAuthenticator.java
+  s_8f7e320957b761::t_d992d023836ddb 13,16,30,36,40-42,139-141,144,168-171,178
+play-services-core/src/main/java/org/microg/gms/checkin/CheckinClient.java
+  s_8f7e320957b761::t_db1033a4ebbd93 54-57
+play-services-core/src/main/java/org/microg/gms/checkin/TriggerReceiver.java
+  s_8f7e320957b761::t_bf607224135866 23-26,29-31,47-66,73-87,91-95,97-110,112,115
+play-services-core/src/main/java/org/microg/gms/gcm/GcmDatabase.java
+  s_8f7e320957b761::t_47ffcb4e74214c 54-60,113-115,119-126,189-191,198-200,347-376
+play-services-core/src/main/java/org/microg/gms/gcm/McsService.java
+  s_8f7e320957b761::t_324e78752f1e58 69,108-110,484-486,489-490,492-493,605-611,617-631,633,647-649,654,676-678,691-693,697-699
+play-services-core/src/main/java/org/microg/gms/gcm/PushRegisterManager.java
+  s_8f7e320957b761::t_8f5ce1fe17d16d 71,73-81,88-94,99-105,108-110,123-124,126,130,159-162,168,175-179,182-187,192,195-196
+play-services-core/src/main/java/org/microg/gms/gcm/RegisterRequest.java
+  s_8f7e320957b761::t_9cdd5333595d7f 48-51,84-90,152,154-159,161
+play-services-core/src/main/java/org/microg/gms/gcm/RegisterResponse.java
+  s_8f7e320957b761::t_203e8c88a6914c 27-30,42
+play-services-core/src/main/java/org/microg/gms/people/PeopleManager.java
+  s_8f7e320957b761::t_812d12184d0559 99-102,136-139
+play-services-core/src/main/java/org/microg/gms/phenotype/ConfigurationProvider.java
+  s_8f7e320957b761::t_4391f88347eacf 19-21,24-26,30-35,40-49,52,55,61-128,130
+play-services-core/src/main/java/org/microg/gms/ui/SelfCheckFragment.java
+  s_8f7e320957b761::t_f0a334d93f2d2a 118-119,122,137-138
+play-services-core/src/main/kotlin/org/microg/gms/accountaction/AccountActionActivity.kt
+  s_8f7e320957b761::t_b64f1e6511a773 10,22-23,54-59
+play-services-core/src/main/kotlin/org/microg/gms/auth/appcert/AppCertManager.kt
+  s_8f7e320957b761::t_942b760f164caf 27,156-162,172,174,184
+play-services-core/src/main/kotlin/org/microg/gms/auth/signin/AssistedSignInActivity.kt
+  s_8f7e320957b761::t_3b1d103701559d 67-69
+play-services-core/src/main/kotlin/org/microg/gms/cryptauth/CryptAuthRequests.kt
+  s_8f7e320957b761::t_db5fa88c256f4f 103-106
+play-services-core/src/main/kotlin/org/microg/gms/games/GamesService.kt
+  s_8f7e320957b761::t_6721b1794c9692 134-142,144
+play-services-core/src/main/kotlin/org/microg/gms/games/ui/InGameUiActivity.kt
+  s_8f7e320957b761::t_66f1d2cdd6fdbd 32-34
+play-services-core/src/main/kotlin/org/microg/gms/games/utils/AccountPromptManager.kt
+  s_8f7e320957b761::t_4663708175d908 30,65-82,84-88,90,132-138,141
+play-services-core/src/main/kotlin/org/microg/gms/gcm/PushRegisterService.kt
+  s_8f7e320957b761::t_8dd49daa932830 84-93,376-390
+play-services-core/src/main/kotlin/org/microg/gms/gcm/registeration/ChimeGmsRegistrationHelper.kt
+  s_8f7e320957b761::t_a8b4ee7f9286ec 123-125
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/FlagsContentCodec.kt
+  s_8f7e320957b761::t_f2dbe03ed028de 1-191
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/HeterodyneSyncer.kt
+  s_8f7e320957b761::t_148d86c2efd8fd 1-437
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/LegacyConfigurationOptions.kt
+  s_8f7e320957b761::t_3e968424d1f464 1-214
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeDatabase.kt
+  s_8f7e320957b761::t_7a4cc95a092d95 1-2566
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeInitializer.kt
+  s_8f7e320957b761::t_d80bf37b7679c5 1-126
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeListeners.kt
+  s_8f7e320957b761::t_7df589a0b7240a 1-76
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeRegistrar.kt
+  s_8f7e320957b761::t_98013379db0f12 1-347
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeResourceReader.kt
+  s_8f7e320957b761::t_d85da7d7b5c2cd 1-235
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeService.kt
+  s_8f7e320957b761::t_dc5be5b3faf841 8-10,12-14,17,20-27,35,38-40,44-110,114-121,124-128,133-157,160-166,170-173,176-186,189-204,208-233,237-245,248-255,258-264,267-270,273-290,293-331,334-348,351-402,406-409,412-414,417-486,489-495,498-501,503
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeSharedStorage.kt
+  s_8f7e320957b761::t_83493a022dcd32 1-110
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeSyncClient.kt
+  s_8f7e320957b761::t_80e309016c709a 1-266
+play-services-core/src/main/kotlin/org/microg/gms/phenotype/PhenotypeSyncDebouncer.kt
+  s_8f7e320957b761::t_50e13aa9e6cdfc 1-92
+play-services-core/src/main/kotlin/org/microg/gms/potokens/PoTokenHelper.kt
+  s_8f7e320957b761::t_3e97563d5574aa 12,16,32-34,36-39,49,51,57-58,62,136-138,144,150,177-192,195-203,207-210,213,217-218,226,228-229,233,235,238-242,244,246-266,268-277,286-290,325-338
+play-services-core/src/main/kotlin/org/microg/gms/potokens/PoTokensService.kt
+  s_8f7e320957b761::t_a5ce228721e9c4 25,36-38,64-68,70
+play-services-core/src/main/kotlin/org/microg/gms/potokens/extensions.kt
+  s_8f7e320957b761::t_5afdc9b17fb866 17-26
+play-services-core/src/main/kotlin/org/microg/gms/ui/UnpackingRedirectActivity.kt
+  s_8f7e320957b761::t_9e0803654fcd11 11-12,18,20,44,75-101
+play-services-core/src/main/kotlin/org/microg/gms/ui/updater/AppUpdater.kt
+  s_8f7e320957b761::t_9b772c4b8a531e 789-798
+play-services-core/src/main/kotlin/org/microg/gms/ui/updater/UpdaterApplication.kt
+  s_8f7e320957b761::t_416de0075bb75a 20-21,24-26,36-40
+play-services-core/src/main/res/layout-v21/activity_barcode_scanning.xml
+  s_8f7e320957b761::t_d63702cb2ea13c 27
+play-services-core/src/main/res/layout/assisted_signin_hint_login.xml
+  s_8f7e320957b761::t_66e2b791210fd8 16,28,37-38
+play-services-core/src/main/res/layout/assisted_signin_multi_layout.xml
+  s_8f7e320957b761::t_3bc4f8b1049733 56
+play-services-core/src/main/res/layout/dialog_game_account_change_confirmation.xml
+  s_8f7e320957b761::t_b91686ec4ecf8b 34,53,68
+play-services-core/src/main/res/layout/dialog_game_account_delete_confirmation.xml
+  s_8f7e320957b761::t_8575801eaa1b1b 15,19
+play-services-core/src/main/res/layout/fragment_game_change_account.xml
+  s_8f7e320957b761::t_dc6fc768dbe266 18,59
+play-services-core/src/main/res/layout/fragment_game_delete_data.xml
+  s_8f7e320957b761::t_42536fcefc267f 20,47,80
+play-services-core/src/main/res/layout/fragment_games_ui_layout.xml
+  s_8f7e320957b761::t_dc4bf0386eee50 82
+play-services-core/src/main/res/layout/item_achievement_data_layout.xml
+  s_8f7e320957b761::t_ad2977940d74b3 32,43,50
+play-services-core/src/main/res/layout/item_achievement_header_layout.xml
+  s_8f7e320957b761::t_c1a103f79dc90e 5,11
+play-services-core/src/main/res/layout/item_achievements_counter.xml
+  s_8f7e320957b761::t_24a5a3f3a754a4 21
+play-services-core/src/main/res/layout/item_game_account_data.xml
+  s_8f7e320957b761::t_1146a99d5103a1 26
+play-services-core/src/main/res/layout/item_game_account_radio_root.xml
+  s_8f7e320957b761::t_4b2f49954b42a6 14
+play-services-core/src/main/res/layout/item_leaderboard_data_layout.xml
+  s_8f7e320957b761::t_e86b71cb661903 32
+play-services-core/src/main/res/layout/item_leaderboard_score_data_layout.xml
+  s_8f7e320957b761::t_c71c6343c0aaa4 32,44,53
+play-services-core/src/main/res/layout/item_leaderboard_score_header_layout.xml
+  s_8f7e320957b761::t_8b71efbf33a3b7 8
+play-services-core/src/main/res/layout/item_snapshot_data_layout.xml
+  s_8f7e320957b761::t_096fbd0648d4f2 39,49
+play-services-core/src/main/res/layout/item_view_game_account_prompt.xml
+  s_8f7e320957b761::t_a4b9d017d80e0f 41
+play-services-core/src/main/res/layout/pick_place.xml
+  s_8f7e320957b761::t_07b03f5cb87555 94,99,114,129
+play-services-core/src/main/res/values-am-rET/plurals.xml
+  s_8f7e320957b761::t_065a7e3419e53a 17-30
+play-services-core/src/main/res/values-am-rET/strings.xml
+  s_8f7e320957b761::t_63a0237d8cc2bb 7-105,107-120,122-455,457-480,482-489
+play-services-core/src/main/res/values-as-rIN/plurals.xml
+  s_8f7e320957b761::t_e27334595a0a6a 17-30
+play-services-core/src/main/res/values-as-rIN/strings.xml
+  s_8f7e320957b761::t_375146e7737917 7-107,109-122,124-458,460-483,485-492
+play-services-core/src/main/res/values-be-rBY/plurals.xml
+  s_8f7e320957b761::t_f6060c1115469c 18-23
+play-services-core/src/main/res/values-be-rBY/strings.xml
+  s_8f7e320957b761::t_81a207c6b4900a 7-105,107-120,122-151,153-200,202-203,205-456,458-481,483-490
+play-services-core/src/main/res/values-bs-rBA/plurals.xml
+  s_8f7e320957b761::t_3d8a7a7b82c512 17-33
+play-services-core/src/main/res/values-bs-rBA/strings.xml
+  s_8f7e320957b761::t_9cbed8ef69c148 7-105,107-120,123-453,455-478,480-487
+play-services-core/src/main/res/values-ca-rES/plurals.xml
+  s_8f7e320957b761::t_efcbd826203129 17-30
+play-services-core/src/main/res/values-ca-rES/strings.xml
+  s_8f7e320957b761::t_352ecb650c2fb4 7-105,107-120,123-199,201-452,454-477,479-486
+play-services-core/src/main/res/values-ckb-rIR/strings.xml
+  s_8f7e320957b761::t_f177b1d706293a 18,21-23,25,42-66,68,70,72,79-101,112-120,125,128-130,132,136,139-142,146,150,157-167,174,177-178,183-186,189-199,201-202,204-208,210-211,214,217,219-220,223,225-227,247-262,273-294,300-332,335-341,343-363,365-426,428-455,457-469,477-478,482-489
+play-services-core/src/main/res/values-el-rGR/strings.xml
+  s_8f7e320957b761::t_83e33cb3e71a6f 10,17,19-20,25,32
+play-services-core/src/main/res/values-et-rEE/plurals.xml
+  s_8f7e320957b761::t_d07f9fa3db6a62 17-30
+play-services-core/src/main/res/values-et-rEE/strings.xml
+  s_8f7e320957b761::t_68263f677bd83b 7-105,107-120,122-455,457-480,482-489
+play-services-core/src/main/res/values-eu-rES/plurals.xml
+  s_8f7e320957b761::t_43f83089f8029b 17-30
+play-services-core/src/main/res/values-eu-rES/strings.xml
+  s_8f7e320957b761::t_0c108bc0ae1833 7-105,107-120,122-453,455-478,480-487
+play-services-core/src/main/res/values-fa-rIR/strings.xml
+  s_8f7e320957b761::t_b0e203212c5d43 191,483-488
+play-services-core/src/main/res/values-fr-rFR/strings.xml
+  s_8f7e320957b761::t_43fcc77daf1f59 100,214,299-301
+play-services-core/src/main/res/values-ga-rIE/strings.xml
+  s_8f7e320957b761::t_edc1ce97e106d9 480
+play-services-core/src/main/res/values-gl-rES/plurals.xml
+  s_8f7e320957b761::t_b53e8685cedfac 18-22
+play-services-core/src/main/res/values-gl-rES/strings.xml
+  s_8f7e320957b761::t_3a1f93df4ca9f5 18,21-23,30-32,43-67,69,71,73,80-102,113-121,126,129-131,133,137,139-144,147,151,158-168,175,178-179,184-187,189-191,193-200,202-203,205-207,209-212,214-215,218,220-221,224,226-228,248-263,274-295,301-333,336-342,344-364,366-427,429-456,458-470,478-479,483-490
+play-services-core/src/main/res/values-hy-rAM/plurals.xml
+  s_8f7e320957b761::t_1c02f2905c023f 17-30
+play-services-core/src/main/res/values-hy-rAM/strings.xml
+  s_8f7e320957b761::t_9d815d1454bd4b 7-107,109-122,124-461,463-486,488-495
+play-services-core/src/main/res/values-in-rID/strings.xml
+  s_8f7e320957b761::t_34543d1bd05fe9 185
+play-services-core/src/main/res/values-ka-rGE/plurals.xml
+  s_8f7e320957b761::t_cf005e4612931e 17-30
+play-services-core/src/main/res/values-ka-rGE/strings.xml
+  s_8f7e320957b761::t_f593f7b7474b62 7-105,107-120,122-460,462-485,487-494
+play-services-core/src/main/res/values-kk-rKZ/plurals.xml
+  s_8f7e320957b761::t_f88949b14d3f27 17-30
+play-services-core/src/main/res/values-kk-rKZ/strings.xml
+  s_8f7e320957b761::t_f9450b38af60a1 7-78,80-90,92-316,318-332,334-341
+play-services-core/src/main/res/values-km-rKH/plurals.xml
+  s_8f7e320957b761::t_d7eda11b6427f1 17
+play-services-core/src/main/res/values-kmr-rTR/plurals.xml
+  s_8f7e320957b761::t_f13c185da35510 22-29
+play-services-core/src/main/res/values-kmr-rTR/strings.xml
+  s_8f7e320957b761::t_5015aa1ca8ffad 15,29-30,34-78,80-90,92-107,109-123,125-143,145-202,251,273-274,276-283
+play-services-core/src/main/res/values-ky-rKG/plurals.xml
+  s_8f7e320957b761::t_bfcced5cb5001d 17-30
+play-services-core/src/main/res/values-ky-rKG/strings.xml
+  s_8f7e320957b761::t_ffbb4c6ffaa698 7-8,10-13,15-78,80-90,93-108,110-143,145-359,361-375,377-384
+play-services-core/src/main/res/values-lo-rLA/plurals.xml
+  s_8f7e320957b761::t_a832edebc2ae12 17-27
+play-services-core/src/main/res/values-lo-rLA/strings.xml
+  s_8f7e320957b761::t_880d6822d4f88f 7-78,80-90,92-360,362-376,378-385
+play-services-core/src/main/res/values-lt-rLT/plurals.xml
+  s_8f7e320957b761::t_385d9c73278312 18-23
+play-services-core/src/main/res/values-lt-rLT/strings.xml
+  s_8f7e320957b761::t_b91d1f850d37b1 18,20-23,25,27-66,68,70,72-101,104,107-120,123-151,153-188,190-200,202-203,205-209,211-213,215,218,220-224,226-295,301-333,336-342,344-364,366-427,429-456,458-481,483-490
+play-services-core/src/main/res/values-lv-rLV/plurals.xml
+  s_8f7e320957b761::t_642f9d16d87fda 17-33
+play-services-core/src/main/res/values-lv-rLV/strings.xml
+  s_8f7e320957b761::t_76a4e8d7c9dc41 13-57,59,61-85,87-97,99-112,115,119-129,131,133-154,156-161,163-193,198-219,222-254,256-285,287-347,349-376,378-392,395-402
+play-services-core/src/main/res/values-mk-rMK/plurals.xml
+  s_8f7e320957b761::t_3fce59f9814f7c 18-21
+play-services-core/src/main/res/values-mk-rMK/strings.xml
+  s_8f7e320957b761::t_c30a408ddb0808 18,21-23,27-32,42-66,68,70,72,79-101,112-120,125,128-130,132,136,138-143,146,150,157-167,174,177-178,183-186,188-202,204-211,213-214,217,219-220,223,225-227,247-262,273-294,300-332,334-341,343-363,365-407,409-425,427-454,456-468,476-477,481-488
+play-services-core/src/main/res/values-mn-rMN/plurals.xml
+  s_8f7e320957b761::t_3d8e33fa4246ff 17-30
+play-services-core/src/main/res/values-mn-rMN/strings.xml
+  s_8f7e320957b761::t_d69d75df361c6a 7-78,80-90,92-358,360-374,376-383
+play-services-core/src/main/res/values-mr-rIN/plurals.xml
+  s_8f7e320957b761::t_a3fe505502ef67 22-29
+play-services-core/src/main/res/values-mr-rIN/strings.xml
+  s_8f7e320957b761::t_c4a846cf73e3c6 7-90,92-104,106-167,169-404,406-424,426-433
+play-services-core/src/main/res/values-ms-rMY/plurals.xml
+  s_8f7e320957b761::t_96a15e1af625e5 17-27
+play-services-core/src/main/res/values-ms-rMY/strings.xml
+  s_8f7e320957b761::t_17ffabbb9543fa 7-12,14-16,18,20-23,25,27-66,68,70,72-105,107-108,110-120,123-141,143-174,176-177,179-187,189-200,202-217,219-274,276-282,284-396,398-412,414-421
+play-services-core/src/main/res/values-pl-rPL/strings.xml
+  s_8f7e320957b761::t_0a3a29be50bec5 179,407,460
+play-services-core/src/main/res/values-ru-rRU/strings.xml
+  s_8f7e320957b761::t_d3206795608aee 446,455
+play-services-core/src/main/res/values-sw-rKE/plurals.xml
+  s_8f7e320957b761::t_50c9005b9d3268 17-30
+play-services-core/src/main/res/values-sw-rKE/strings.xml
+  s_8f7e320957b761::t_f87e82e241177c 7-78,80-90,92-353,355-368
+play-services-core/src/main/res/values-ta-rIN/strings.xml
+  s_8f7e320957b761::t_e2c629ff8d1725 7-56,58-66,68-298,300-313
+play-services-core/src/main/res/values-te-rIN/strings.xml
+  s_8f7e320957b761::t_ec6eda81e897cb 7-9
+play-services-core/src/main/res/values-th-rTH/strings.xml
+  s_8f7e320957b761::t_c3009f5717e400 241,243,246
+play-services-core/src/main/res/values-tr-rTR/strings.xml
+  s_8f7e320957b761::t_5aa130db7988fc 190
+play-services-core/src/main/res/values-uz-rUZ/plurals.xml
+  s_8f7e320957b761::t_1a37981137316b 22-29
+play-services-core/src/main/res/values-uz-rUZ/strings.xml
+  s_8f7e320957b761::t_a767805231c94e 10,12,27,31-72,74-82,84-97,99-112,114-121,123
+play-services-core/src/main/res/values-v31/themes.xml
+  s_8f7e320957b761::t_e6e74e7c282998 3-5
+play-services-core/src/main/res/values-zh-rTW/strings.xml
+  s_8f7e320957b761::t_d9b5fab65edd64 10,100,222,245,274,324,329,362,377,385,483
+play-services-core/src/main/res/values-zu-rZA/plurals.xml
+  s_8f7e320957b761::t_56052da8be6994 17-30
+play-services-core/src/main/res/values-zu-rZA/strings.xml
+  s_8f7e320957b761::t_021f3235092b06 7-105,107-120,122-455,457-480,482-489
+play-services-droidguard/core/src/main/kotlin/org/microg/gms/droidguard/core/DroidGuardHandleImpl.kt
+  s_8f7e320957b761::t_454b03be037941 28-32,68-84,108-112,128-138,151-153
+play-services-droidguard/core/src/main/kotlin/org/microg/gms/droidguard/core/NetworkHandleProxyFactory.kt
+  s_8f7e320957b761::t_2c2919f17f4257 22,137-139,179-181
+play-services-droidguard/core/src/main/kotlin/org/microg/gms/droidguard/core/RemoteHandleImpl.kt
+  s_8f7e320957b761::t_af164915237236 43-46
+play-services-location/core/provider/src/main/AndroidManifest.xml
+  s_8f7e320957b761::t_8c8a00dd10692c 35,39
+play-services-location/core/provider/src/main/kotlin/org/microg/gms/location/network/wifi/MovingWifiHelper.kt
+  s_8f7e320957b761::t_bc938029cd2ab6 150-155
+play-services-location/core/src/main/AndroidManifest.xml
+  s_8f7e320957b761::t_1cb5ec05627511 92
+play-services-location/core/src/main/res/values-am-rET/strings.xml
+  s_8f7e320957b761::t_b7bde3ee66cd94 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-as-rIN/strings.xml
+  s_8f7e320957b761::t_3a80cb90d56815 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-be-rBY/strings.xml
+  s_8f7e320957b761::t_a5fdf04abf91af 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-bs-rBA/strings.xml
+  s_8f7e320957b761::t_8469616b4b9b68 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-ca-rES/strings.xml
+  s_8f7e320957b761::t_7c877be3197160 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-ckb-rIR/strings.xml
+  s_8f7e320957b761::t_70217a72aebb63 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-et-rEE/strings.xml
+  s_8f7e320957b761::t_263e0385eadcba 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-eu-rES/strings.xml
+  s_8f7e320957b761::t_e158a28a0e5782 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-fr-rFR/strings.xml
+  s_8f7e320957b761::t_e5431c9383326e 67-68,70-71
+play-services-location/core/src/main/res/values-gl-rES/strings.xml
+  s_8f7e320957b761::t_3f6db4141587a6 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-hy-rAM/strings.xml
+  s_8f7e320957b761::t_7f982052f7f485 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-ka-rGE/strings.xml
+  s_8f7e320957b761::t_3f7bde5a4dcdd9 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-kk-rKZ/strings.xml
+  s_8f7e320957b761::t_a42fa4960074b4 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-ky-rKG/strings.xml
+  s_8f7e320957b761::t_8f7bc0f515aba9 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-lo-rLA/strings.xml
+  s_8f7e320957b761::t_d6a027a308e01d 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-lt-rLT/strings.xml
+  s_8f7e320957b761::t_1dea912aca3bed 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-lv-rLV/strings.xml
+  s_8f7e320957b761::t_80c1a912906a60 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-mk-rMK/strings.xml
+  s_8f7e320957b761::t_bd9d5f670bc96a 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-mn-rMN/strings.xml
+  s_8f7e320957b761::t_906e88bd2ed941 7-55,57-58,60,62-63,65-66
+play-services-location/core/src/main/res/values-ms-rMY/strings.xml
+  s_8f7e320957b761::t_3aafe470a09f79 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-sw-rKE/strings.xml
+  s_8f7e320957b761::t_1b8d774ece409d 7-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-ta-rIN/strings.xml
+  s_8f7e320957b761::t_eb8ea3a2cded0b 7-54,56-57,59,61-62,64-65
+play-services-location/core/src/main/res/values-uz-rUZ/strings.xml
+  s_8f7e320957b761::t_7cc139f5d7c330 7-40,42-56,58-59,61,63-64,66-67
+play-services-location/core/src/main/res/values-zh-rTW/strings.xml
+  s_8f7e320957b761::t_7df4d07b3b4bb8 34,42,47
+play-services-location/core/src/main/res/values-zu-rZA/strings.xml
+  s_8f7e320957b761::t_bf8aa7fc1479b9 7-56,58-59,61,63-64,66-67
+play-services-maps/core/mapbox/src/main/kotlin/org/microg/gms/maps/mapbox/GoogleMap.kt
+  s_8f7e320957b761::t_404687aaf03a75 54-56,364-366,370-397,427-430,461-463,859-861
+play-services-maps/core/mapbox/src/main/kotlin/org/microg/gms/maps/mapbox/model/TileOverlay.kt
+  s_8f7e320957b761::t_e06433e3406a52 16-18,33-36,42-49,59-62,64-72,74,90-92,99-100,102-103,111-113
+safe-parcel-processor/build.gradle
+  s_8f7e320957b761::t_0cf57b6b7783b8 1-19
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "740461d5d86bdb5eb0c567a6fdfa4cedb95adf4b",
+  "prompts": {},
+  "sessions": {
+    "s_8f7e320957b761": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9b6d3dd0-03c7-4cd3-aadd-ab18c688a860",
+        "model": "maas-glm-5-3-260814"
+      },
+      "human_author": "y00798287 <yangwei1@huawei.com>"
+    }
+  }
+}
